@@ -1,4 +1,4 @@
-// Second-wave inflow scalper for the pump.fun 6h paper replay (agent-fun/replay/v2).
+// Second-wave inflow scalper for the pump.fun 6h paper replay (agent-fun/replay/v2, patient).
 //
 // A fresh curve's first spike usually round-trips back down, and a curve that
 // never attracts broad buying rarely starts later. The tradable moment is the
